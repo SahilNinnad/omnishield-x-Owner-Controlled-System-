@@ -1,0 +1,63 @@
+Module	Key Capabilities
+1. Advanced Firewall & Network Defense	
+• Real-time network security monitoring
+
+
+• Policy-controlled traffic inspection & threat detection
+
+
+• Scoped IP/port blocking and defensive enforcement
+
+2. Server Shield	
+• Automated SSH/FTP brute-force detection
+
+
+• Continuous server security posture monitoring
+
+
+• Controlled source-IP containment
+
+3. USB Guard	
+• Zero-trust removable-device detection
+
+
+• Automated device isolation and pre-mount security scanning
+
+
+• Forensic evidence preservation
+
+4. Threat Intelligence	
+• Suspicious IP monitoring & reputation tracking
+
+
+• Passive threat intelligence enrichment
+
+
+• Attack timeline reconstruction & incident investigation
+
+5. Endpoint Protection	
+• Client-side telemetry and security monitoring
+
+
+• Granular device security controls
+
+
+• Centralized fleet security posture visibility
+
+6. Governed Incident Response	
+• Approval-gated execution for high-impact actions
+
+
+• Controlled threat containment workflows
+
+
+• Audit-oriented digital evidence handling
+
+7. Security Hardening	
+• Production-ready TLS deployment templates
+
+
+• MFA/SSO authentication integration hooks
+
+
+• Adaptive rate limiting & Ed25519 cryptographic release-signing workflows
